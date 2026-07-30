@@ -95,63 +95,80 @@
     <span class="badge">Flatmate Court</span>
     <h1>Privacy Policy</h1>
     <p class="sub">How the Flatmate Court app handles your information.</p>
-    <p class="dates"><strong>Effective date:</strong> 13 June 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 14 June 2026</p>
+    <p class="dates"><strong>Effective date:</strong> 13 June 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 30 July 2026</p>
   </header>
 
   <p>This Privacy Policy explains how <strong>Ricou Developments</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;) handles information in connection with the <strong>Flatmate Court</strong> mobile application (the &ldquo;App&rdquo;). Flatmate Court is a light-hearted entertainment app for settling household disputes. It is not a real legal service and provides no legal advice.</p>
 
   <div class="callout">
-    <strong>The short version.</strong> Flatmate Court works entirely on your device. We do not run accounts, and your cases, the names you enter, your house laws and your settings never leave your phone — we cannot see them. The only data that ever leaves the device is (1) anonymous crash diagnostics and (2) data collected by our advertising provider, both described below. The App continues to work fully offline; with no internet connection, no ads are shown and nothing is sent anywhere.
+    <strong>The short version.</strong> Flatmate Court has two halves. The <em>solo</em> half (your private casebook, personal house laws, settings) lives only on your phone. The <em>household</em> half is shared by design: when you create an account and join a household, your display name, your generated avatar, and the cases and house rules your household votes on are stored in the cloud so your flatmates can see them &mdash; that is the whole point. You can delete your account, and everything that is only yours, from inside the App at any time (<a href="#delete-account">how, below</a>).
   </div>
 
   <h2>1. Information stored only on your device</h2>
-  <p>Everything you create in the App — the cases you file, the (real or fake) names of parties, verdicts, your saved casebook, custom house laws, and your humour/theme settings — is stored <strong>locally on your device only</strong>. It is never uploaded to us or to any server. We have no access to it. You can erase it at any time from <em>Settings &rarr; Clear Casebook</em>, or by clearing the App&rsquo;s data / uninstalling the App.</p>
+  <p>Your private casebook (cases you judge solo), your personal house laws, and your settings are stored <strong>locally on your device only</strong>. They are never uploaded. You can erase them from <em>Settings &rarr; Clear Casebook</em>, or by clearing the App&rsquo;s data or uninstalling. The App also offers a full export (<em>Settings &rarr; Export Casebook</em>) that shares a copy of your data as a document you control.</p>
 
-  <h2>2. Information that leaves the device</h2>
+  <h2>2. Information stored in the cloud (accounts &amp; households)</h2>
+  <p>To share a court with your flatmates, the App uses Google <strong>Firebase</strong> (Google Ireland Limited / Google LLC), with data stored in the <strong>European Union</strong> (europe-west1). When you sign up we store:</p>
+  <ul>
+    <li><strong>Account:</strong> your email address and authentication details (managed by Firebase Authentication; sign-in with email/password or Google).</li>
+    <li><strong>Public profile:</strong> the display name you choose and your generated avatar (a drawing, never a photo). Your household members see these.</li>
+    <li><strong>Household data:</strong> household names, membership lists, invitations (including the email address you enter when inviting someone), shared invite codes, cases filed to a household (the charge, the parties, the answers that generate the verdict), votes, witness statements, and house rules with their voting history. This content is visible to the members of that household &mdash; that is its purpose.</li>
+    <li><strong>Evidence photographs:</strong> if you attach a photo to a case, it is uploaded so your flatmates can view it, and it is <strong>automatically deleted from the server once every member has seen it</strong>. Photos you take with the in-app camera are also saved to your own device gallery in a &ldquo;Court Evidence&rdquo; album, under your control.</li>
+    <li><strong>Push token:</strong> a device token so the App can notify you when your household files a case, votes, or summons you as a witness. You can mute any household&rsquo;s notifications inside the App.</li>
+  </ul>
+  <p>We also send certain <strong>service emails</strong> through our providers: account verification and password-reset emails, and &mdash; if you invite someone who does not have the App &mdash; a one-off invitation email to the address you entered.</p>
 
-  <h3>a) Crash diagnostics (Sentry)</h3>
-  <p>To find and fix bugs, the App may send <strong>anonymous crash and error diagnostics</strong> to Sentry (Functional Software, Inc.). These reports contain technical information such as the type of error, a stack trace, the App version, your device model and operating-system version. They <strong>do not</strong> include your cases, the names you entered, or any content you created. Crash data for this App is processed in the European Union (Sentry&rsquo;s EU region). See Sentry&rsquo;s <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">privacy policy</a>.</p>
+  <h2 id="delete-account">3. Deleting your account and your data</h2>
+  <div class="callout">
+    <p><strong>In the App:</strong> <em>Settings &rarr; Delete my account</em>. This permanently deletes your authentication account, your email address, your profile (name and avatar), your push token, any pending email-verification record, and your witness index, and removes you from every household (ownership passes to the longest-standing remaining member; an empty household dissolves).</p>
+    <p><strong>What remains:</strong> cases your households already decided, and votes already cast, stay in those households&rsquo; shared records &mdash; they belong to the household&rsquo;s history, and after deletion they are no longer linked to any account. Content on your own device stays on your device until you clear or uninstall the App.</p>
+    <p><strong>Without the App:</strong> email <a href="mailto:flatmatecourt.app@gmail.com">flatmatecourt.app@gmail.com</a> from the address on the account and we will delete it for you.</p>
+  </div>
 
-  <h3>b) Advertising (Google AdMob)</h3>
-  <p>The App may show occasional advertisements supplied by <strong>Google AdMob</strong> (Google Ireland Limited / Google LLC). To serve ads, Google may collect and process information including a device advertising identifier, IP address, and general device and usage information. This is governed by Google&rsquo;s policies, not ours:</p>
+  <h2>4. Crash diagnostics (Sentry)</h2>
+  <p>To find and fix bugs, the App and its server functions may send <strong>crash and error diagnostics</strong> to Sentry (Functional Software, Inc.): the type of error, a stack trace, the App version, your device model and operating-system version. They do not include your cases or the content you created. Crash data for this App is processed in the European Union (Sentry&rsquo;s EU region). See Sentry&rsquo;s <a href="https://sentry.io/privacy/" target="_blank" rel="noopener">privacy policy</a>.</p>
+
+  <h2>5. Advertising (Google AdMob)</h2>
+  <p>The App may show occasional advertisements supplied by <strong>Google AdMob</strong>. To serve ads, Google may collect and process information including a device advertising identifier, IP address, and general device and usage information, governed by Google&rsquo;s policies:</p>
   <ul>
     <li><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
     <li><a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a></li>
   </ul>
-  <p>Ads are shown only when the device is online. If the device is offline, no ads are requested and no advertising data is collected; the App still works normally.</p>
 
-  <h2>3. Consent (EEA, UK &amp; Switzerland)</h2>
-  <p>If you are located in the European Economic Area, the United Kingdom or Switzerland, the App presents a consent message (via Google&rsquo;s User Messaging Platform) before personalised ads are shown, in line with applicable data-protection and ePrivacy rules. You may choose non-personalised ads where offered, and you can change your choice later from your device&rsquo;s Google ad settings.</p>
+  <h2>6. Consent (EEA, UK &amp; Switzerland)</h2>
+  <p>If you are located in the European Economic Area, the United Kingdom or Switzerland, the App presents a consent message (via Google&rsquo;s User Messaging Platform) before personalised ads are shown. You may choose non-personalised ads where offered, and you can change your choice later from your device&rsquo;s Google ad settings.</p>
 
-  <h2>4. Legal bases for processing (GDPR)</h2>
+  <h2>7. Legal bases for processing (GDPR)</h2>
   <ul>
-    <li><strong>Consent</strong> — for personalised advertising and any associated identifiers.</li>
-    <li><strong>Legitimate interests</strong> — for anonymous crash diagnostics used solely to keep the App stable and secure.</li>
+    <li><strong>Performance of a contract</strong> &mdash; account, profile, household and case data: the shared court you signed up for cannot work without it.</li>
+    <li><strong>Consent</strong> &mdash; personalised advertising and any associated identifiers.</li>
+    <li><strong>Legitimate interests</strong> &mdash; crash diagnostics used solely to keep the App stable and secure, and service emails needed to protect accounts (verification, password reset).</li>
   </ul>
 
-  <h2>5. Children</h2>
+  <h2>8. Children</h2>
   <p>Flatmate Court is intended for a general audience and is not directed at children under 13 (or the equivalent minimum age in your country). We do not knowingly collect personal information from children.</p>
 
-  <h2>6. Data retention</h2>
-  <p>Content you create stays on your device until you delete it or uninstall the App. Crash diagnostics are retained by Sentry for a limited period under their standard retention settings. Advertising data is retained by Google under its own policies.</p>
+  <h2>9. Data retention</h2>
+  <p>Cloud data is kept while your account exists and is removed as described in <a href="#delete-account">Section 3</a> when you delete it. Evidence photos are deleted automatically once every household member has seen them. Unverified accounts created without an invitation are disabled after 48 hours and deleted after a further 7 days. Undecided cases are retired after 14 days (their ballot closes; the record remains with the household). Local content stays on your device until you delete it. Crash diagnostics are retained by Sentry, and advertising data by Google, under their own retention policies.</p>
 
-  <h2>7. Your rights</h2>
-  <p>Because the content you create is stored only on your device, you are in direct control of it and can delete it at any time (see Section 1). Depending on your location (e.g. under the GDPR), you may also have rights to access, correct, delete, or restrict the processing of personal data, and to object to processing or withdraw consent. For data held by our providers, you can also exercise rights directly with Google and Sentry via the links above. To make a request to us, use the contact details below.</p>
+  <h2>10. Your rights</h2>
+  <p>Depending on your location (e.g. under the GDPR), you have rights to access, correct, delete, or restrict the processing of personal data, to data portability, and to object to processing or withdraw consent. In the App: your profile is editable at any time (tap your avatar), your data is exportable (<em>Settings &rarr; Export Casebook</em>), and your account is deletable (<a href="#delete-account">Section 3</a>). For data held by our providers, you can also exercise rights directly with Google and Sentry. For anything else, use the contact details below.</p>
 
-  <h2>8. Third-party services</h2>
+  <h2>11. Third-party services</h2>
   <table>
     <tr><th>Service</th><th>Purpose</th><th>Policy</th></tr>
+    <tr><td>Google Firebase</td><td>Accounts, household data, photos, notifications (EU region)</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a></td></tr>
     <tr><td>Google AdMob</td><td>Advertising</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></td></tr>
     <tr><td>Sentry</td><td>Crash &amp; error diagnostics</td><td><a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry Privacy Policy</a></td></tr>
   </table>
 
-  <h2>9. International transfers</h2>
-  <p>Crash diagnostics are processed in the EU. Google may process advertising data in the United States and other countries under appropriate safeguards described in its privacy policy.</p>
+  <h2>12. International transfers</h2>
+  <p>Household data and crash diagnostics are processed in the EU. Google may process authentication and advertising data in the United States and other countries under appropriate safeguards described in its privacy policy.</p>
 
-  <h2>10. Changes to this policy</h2>
+  <h2>13. Changes to this policy</h2>
   <p>We may update this policy from time to time. Material changes will be reflected by updating the &ldquo;Last updated&rdquo; date above and, where appropriate, through an in-app notice.</p>
 
-  <h2>11. Contact</h2>
+  <h2>14. Contact</h2>
   <p>Questions about this policy or your data? Contact us at:<br />
   <a href="mailto:flatmatecourt.app@gmail.com">flatmatecourt.app@gmail.com</a></p>
 
