@@ -95,7 +95,7 @@
     <span class="badge">Flatmate Court</span>
     <h1>Privacy Policy</h1>
     <p class="sub">How the Flatmate Court app handles your information.</p>
-    <p class="dates"><strong>Effective date:</strong> 13 June 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 30 July 2026</p>
+    <p class="dates"><strong>Effective date:</strong> 13 June 2026 &nbsp;·&nbsp; <strong>Last updated:</strong> 4 September 2026</p>
   </header>
 
   <p>This Privacy Policy explains how <strong>Ricou Developments</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;) handles information in connection with the <strong>Flatmate Court</strong> mobile application (the &ldquo;App&rdquo;). Flatmate Court is a light-hearted entertainment app for settling household disputes. It is not a real legal service and provides no legal advice.</p>
@@ -111,16 +111,23 @@
   <p>To share a court with your flatmates, the App uses Google <strong>Firebase</strong> (Google Ireland Limited / Google LLC), with data stored in the <strong>European Union</strong> (europe-west1). When you sign up we store:</p>
   <ul>
     <li><strong>Account:</strong> your email address and authentication details (managed by Firebase Authentication; sign-in with email/password or Google).</li>
-    <li><strong>Public profile:</strong> the display name you choose and your generated avatar (a drawing, never a photo). Your household members see these.</li>
-    <li><strong>Household data:</strong> household names, membership lists, invitations (including the email address you enter when inviting someone), shared invite codes, cases filed to a household (the charge, the parties, the answers that generate the verdict), votes, witness statements, and house rules with their voting history. This content is visible to the members of that household &mdash; that is its purpose.</li>
+    <li><strong>Public profile:</strong> the display name you choose, your generated avatar (a drawing, never a photo), and how you would like the App to refer to you. Your household members see these.</li>
+    <li><strong>Household data:</strong> household names and their chosen picture, membership lists, invitations (including the email address you enter when inviting someone), shared invite codes, cases filed to a household (the charge, the parties, the answers that generate the verdict), the comments your household writes on a case, votes, witness statements, house rules with their voting history, and the household chores you mark done together with the fictional in-app gold they earn. This content is visible to the members of that household &mdash; that is its purpose.</li>
     <li><strong>Evidence photographs:</strong> if you attach a photo to a case, it is uploaded so your flatmates can view it, and it is <strong>automatically deleted from the server once every member has seen it</strong>. Photos you take with the in-app camera are also saved to your own device gallery in a &ldquo;Court Evidence&rdquo; album, under your control.</li>
-    <li><strong>Push token:</strong> a device token so the App can notify you when your household files a case, votes, or summons you as a witness. You can mute any household&rsquo;s notifications inside the App.</li>
+    <li><strong>Push token:</strong> a device token so the App can notify you when your household files a case, votes, or summons you as a witness. You can mute any household&rsquo;s notifications inside the App, or switch off a whole kind of notification (cases, comments, witnesses, house business) from <em>Settings</em>.</li>
   </ul>
   <p>We also send certain <strong>service emails</strong> through our providers: account verification and password-reset emails, and &mdash; if you invite someone who does not have the App &mdash; a one-off invitation email to the address you entered.</p>
 
+  <h2 id="email-ballots">2a. Members who vote by email</h2>
+  <p>A household can seat a member by email address alone, so somebody who has not installed the App can still take part. If your household does that, then when a case is filed we email that address a <strong>ballot</strong>: it names the person accused, states the charge, includes what the accuser wrote, and links to a private web page where that person casts their vote. If the case has an evidence photograph, the page shows it <strong>once</strong>, and the photograph is destroyed as soon as it has been displayed.</p>
+  <p>Two things follow from this, and you should know both before you file a case or invite somebody by email. First, the link is unguessable but it is a web address, so anyone who is given that email can open it &mdash; it is not protected by a password. Second, the address you enter belongs to a real person who has not signed up to anything: <strong>only add an address whose owner is content to receive it</strong>. That person can ask us to remove their address and their ballots at any time using the contact details below, whether or not they ever use the App.</p>
+
+  <h2 id="treatment">2b. How the App refers to you</h2>
+  <p>Your profile records whether the App should call you <em>he</em>, <em>she</em>, or <em>they</em>. This is a <strong>grammatical setting, not a declaration of identity</strong>, and we do not treat it as one: the App is translated into fifty-one languages, many of which inflect verbs, adjectives and articles according to the person being spoken about, and without this setting a sentence naming you would simply be wrong in those languages. It is shared with your household members for exactly that reason &mdash; their copy of the App has to build sentences about you on their own device. <em>They</em> is the wording the App uses everywhere by default, so choosing it discloses nothing at all. You can change the setting whenever you like by tapping your avatar, and it is deleted with your profile.</p>
+
   <h2 id="delete-account">3. Deleting your account and your data</h2>
   <div class="callout">
-    <p><strong>In the App:</strong> <em>Settings &rarr; Delete my account</em>. This permanently deletes your authentication account, your email address, your profile (name and avatar), your push token, any pending email-verification record, and your witness index, and removes you from every household (ownership passes to the longest-standing remaining member; an empty household dissolves).</p>
+    <p><strong>In the App:</strong> <em>Settings &rarr; Delete my account</em>. This permanently deletes your authentication account, your email address, your profile (name, avatar and the setting in Section&nbsp;2b), your push token, any pending email-verification record, and your witness index, and removes you from every household (ownership passes to the longest-standing remaining member; an empty household dissolves).</p>
     <p><strong>What remains:</strong> cases your households already decided, and votes already cast, stay in those households&rsquo; shared records &mdash; they belong to the household&rsquo;s history, and after deletion they are no longer linked to any account. Content on your own device stays on your device until you clear or uninstall the App.</p>
     <p><strong>Without the App:</strong> email <a href="mailto:flatmatecourt.app@gmail.com">flatmatecourt.app@gmail.com</a> from the address on the account and we will delete it for you.</p>
   </div>
@@ -160,10 +167,11 @@
     <tr><td>Google Firebase</td><td>Accounts, household data, photos, notifications (EU region)</td><td><a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy</a></td></tr>
     <tr><td>Google AdMob</td><td>Advertising</td><td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></td></tr>
     <tr><td>Sentry</td><td>Crash &amp; error diagnostics</td><td><a href="https://sentry.io/privacy/" target="_blank" rel="noopener">Sentry Privacy Policy</a></td></tr>
+    <tr><td>Resend</td><td>Delivery of the service emails described above (verification, password reset, invitations, ballots)</td><td><a href="https://resend.com/legal/privacy-policy" target="_blank" rel="noopener">Resend Privacy Policy</a></td></tr>
   </table>
 
   <h2>12. International transfers</h2>
-  <p>Household data and crash diagnostics are processed in the EU. Google may process authentication and advertising data in the United States and other countries under appropriate safeguards described in its privacy policy.</p>
+  <p>Household data and crash diagnostics are processed in the EU. Google may process authentication and advertising data, and our email provider may process the addresses and message contents described above, in the United States and other countries under the safeguards described in their respective privacy policies.</p>
 
   <h2>13. Changes to this policy</h2>
   <p>We may update this policy from time to time. Material changes will be reflected by updating the &ldquo;Last updated&rdquo; date above and, where appropriate, through an in-app notice.</p>
