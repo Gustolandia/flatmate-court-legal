@@ -18,6 +18,18 @@ body {
   line-height: 1.65;
 }
 .wrap { max-width: 760px; margin: 0 auto; padding: 40px 22px 72px; }
+/* Urdu is written slanting down, line by line. */
+:lang(ur) { line-height: 2.1; }
+/* Korean breaks a line between words. */
+:lang(ko) { word-break: keep-all; }
+.languages { margin-bottom: 24px; font-size: 0.95rem; }
+.languages summary { cursor: pointer; color: var(--court-red); font-weight: 700; width: fit-content; }
+.languages summary::before { content: "\1F310\00A0"; }
+.languages div { display: flex; flex-wrap: wrap; gap: 6px 18px; padding: 12px 0 4px; }
+.languages a { line-height: 1.9; }
+.note { color: var(--ink-muted); font-size: 0.92rem; }
+/* These scripts have no slanted letters. */
+:is(:lang(ar), :lang(fa), :lang(ur), :lang(he), :lang(hi), :lang(mr), :lang(ne), :lang(gu), :lang(pa), :lang(bn), :lang(or), :lang(si), :lang(ta), :lang(te), :lang(kn), :lang(ml), :lang(th), :lang(km), :lang(my), :lang(zh-Hans), :lang(zh-Hant), :lang(yue), :lang(ja), :lang(ko), :lang(am)) em { font-style: normal; font-weight: 700; }
 header {
   border-bottom: 3px solid var(--court-red);
   padding-bottom: 20px;
@@ -39,7 +51,6 @@ h1 {
   font-size: 2rem;
   color: var(--ink-navy);
   margin: 16px 0 4px;
-  letter-spacing: 0.3px;
 }
 .sub { color: var(--ink-muted); font-size: 0.95rem; margin: 0; }
 .dates { color: var(--ink-muted); font-size: 0.85rem; margin-top: 10px; }
@@ -55,12 +66,12 @@ a { color: var(--court-red); }
 .callout {
   background: var(--parchment-card);
   border: 1.5px solid var(--border);
-  border-left: 5px solid var(--gold);
+  border-inline-start: 5px solid var(--gold);
   border-radius: 10px;
   padding: 16px 18px;
   margin: 20px 0;
 }
-ul { padding-left: 22px; }
+ul { padding-inline-start: 22px; }
 li { margin: 6px 0; }
 code {
   background: var(--parchment-card);
@@ -77,5 +88,5 @@ footer {
   font-size: 0.85rem;
 }
 table { border-collapse: collapse; width: 100%; margin: 12px 0; }
-th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; font-size: 0.92rem; }
+th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: start; vertical-align: top; font-size: 0.92rem; }
 th { background: var(--parchment-card); color: var(--ink-navy); }
